@@ -64,4 +64,4 @@ curl -f http://127.0.0.1:8080/api/slips/process \
 
 - 작업은 `feature/*`, `fix/*`, `docs/*`, `chore/*` 브랜치에서 하고 `main`으로 PR을 올린다.
 - 커밋 메시지와 PR 제목은 `type: 한국어 요약` 형식이다. type은 `feat`, `fix`, `docs`, `style`, `refactor`, `test`, `chore`를 쓴다.
-- 모든 PR은 merge commit으로 머지한다(squash·rebase는 저장소 설정에서 꺼져 있다). 머지 커밋 제목은 `PR 제목 (#번호)`, 본문은 PR 본문으로 자동 입력되며, PR 본문은 `.github/pull_request_template.md` 항목을 채운다.
+- 모든 PR은 merge commit으로 머지한다(squash·rebase는 저장소 설정에서 꺼져 있다). 머지 커밋 제목은 `PR 제목 (#번호)`, 본문은 PR 본문으로 자동 입력되며, PR 본문은 `.github/pull_request_template.md` 항목을 채운다. 머지 커밋 본문에는 `## 검증` 이전까지만 남긴다. CLI에서는 GMS `scripts/merge-pr.sh <저장소> <번호>`로 머지하고, 웹에서 머지하면 본문 입력칸에서 `## 검증` 이하를 지운다.
